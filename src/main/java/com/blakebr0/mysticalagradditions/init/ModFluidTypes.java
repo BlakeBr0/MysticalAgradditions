@@ -2,6 +2,7 @@ package com.blakebr0.mysticalagradditions.init;
 
 import com.blakebr0.mysticalagradditions.MysticalAgradditions;
 import net.minecraft.sounds.SoundEvents;
+import net.minecraft.world.level.pathfinder.PathType;
 import net.neoforged.neoforge.common.SoundActions;
 import net.neoforged.neoforge.fluids.FluidType;
 import net.neoforged.neoforge.registries.DeferredHolder;
@@ -23,7 +24,14 @@ public final class ModFluidTypes {
 
     private static DeferredHolder<FluidType, FluidType> registerMolten(String name) {
         var properties = FluidType.Properties.create()
-                .density(2000).viscosity(10000).temperature(1000)
+                .canSwim(false)
+                .canDrown(false)
+                .pathType(PathType.LAVA)
+                .adjacentPathType(null)
+                .lightLevel(15)
+                .density(2000)
+                .viscosity(10000)
+                .temperature(1000)
                 .sound(SoundActions.BUCKET_FILL, SoundEvents.BUCKET_FILL_LAVA)
                 .sound(SoundActions.BUCKET_EMPTY, SoundEvents.BUCKET_EMPTY_LAVA);
 

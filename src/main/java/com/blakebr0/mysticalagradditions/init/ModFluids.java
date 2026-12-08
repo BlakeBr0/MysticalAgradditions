@@ -1,7 +1,12 @@
 package com.blakebr0.mysticalagradditions.init;
 
 import com.blakebr0.mysticalagradditions.MysticalAgradditions;
+import net.minecraft.core.BlockPos;
 import net.minecraft.core.registries.Registries;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.InsideBlockEffectApplier;
+import net.minecraft.world.entity.InsideBlockEffectType;
+import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.LiquidBlock;
 import net.minecraft.world.level.material.Fluid;
 import net.neoforged.bus.api.SubscribeEvent;
@@ -44,103 +49,125 @@ public final class ModFluids {
         event.register(Registries.FLUID, registry -> {
             registry.register(
                     MysticalAgradditions.resource("molten_prosperity"),
-                    new BaseFlowingFluid.Source(MOLTEN_PROSPERITY_PROPERTIES
+                    createMoltenSourceFluid(MOLTEN_PROSPERITY_PROPERTIES
                             .block(() -> (LiquidBlock) ModBlocks.MOLTEN_PROSPERITY.get())
                             .bucket(ModItems.MOLTEN_PROSPERITY_BUCKET)
                     )
             );
             registry.register(
                     MysticalAgradditions.resource("molten_prosperity_flowing"),
-                    new BaseFlowingFluid.Flowing(MOLTEN_PROSPERITY_PROPERTIES)
+                    createMoltenFlowingFluid(MOLTEN_PROSPERITY_PROPERTIES)
             );
             registry.register(
                     MysticalAgradditions.resource("molten_inferium"),
-                    new BaseFlowingFluid.Source(MOLTEN_INFERIUM_PROPERTIES
+                    createMoltenSourceFluid(MOLTEN_INFERIUM_PROPERTIES
                             .block(() -> (LiquidBlock) ModBlocks.MOLTEN_INFERIUM.get())
                             .bucket(ModItems.MOLTEN_INFERIUM_BUCKET)
                     )
             );
             registry.register(
                     MysticalAgradditions.resource("molten_inferium_flowing"),
-                    new BaseFlowingFluid.Flowing(MOLTEN_INFERIUM_PROPERTIES)
+                    createMoltenFlowingFluid(MOLTEN_INFERIUM_PROPERTIES)
             );
             registry.register(
                     MysticalAgradditions.resource("molten_prudentium"),
-                    new BaseFlowingFluid.Source(MOLTEN_PRUDENTIUM_PROPERTIES
+                    createMoltenSourceFluid(MOLTEN_PRUDENTIUM_PROPERTIES
                             .block(() -> (LiquidBlock) ModBlocks.MOLTEN_PRUDENTIUM.get())
                             .bucket(ModItems.MOLTEN_PRUDENTIUM_BUCKET)
                     )
             );
             registry.register(
                     MysticalAgradditions.resource("molten_prudentium_flowing"),
-                    new BaseFlowingFluid.Flowing(MOLTEN_PRUDENTIUM_PROPERTIES)
+                    createMoltenFlowingFluid(MOLTEN_PRUDENTIUM_PROPERTIES)
             );
             registry.register(
                     MysticalAgradditions.resource("molten_tertium"),
-                    new BaseFlowingFluid.Source(MOLTEN_TERTIUM_PROPERTIES
+                    createMoltenSourceFluid(MOLTEN_TERTIUM_PROPERTIES
                             .block(() -> (LiquidBlock) ModBlocks.MOLTEN_TERTIUM.get())
                             .bucket(ModItems.MOLTEN_TERTIUM_BUCKET)
                     )
             );
             registry.register(
                     MysticalAgradditions.resource("molten_tertium_flowing"),
-                    new BaseFlowingFluid.Flowing(MOLTEN_TERTIUM_PROPERTIES)
+                    createMoltenFlowingFluid(MOLTEN_TERTIUM_PROPERTIES)
             );
             registry.register(
                     MysticalAgradditions.resource("molten_imperium"),
-                    new BaseFlowingFluid.Source(MOLTEN_IMPERIUM_PROPERTIES
+                    createMoltenSourceFluid(MOLTEN_IMPERIUM_PROPERTIES
                             .block(() -> (LiquidBlock) ModBlocks.MOLTEN_IMPERIUM.get())
                             .bucket(ModItems.MOLTEN_IMPERIUM_BUCKET)
                     )
             );
             registry.register(
                     MysticalAgradditions.resource("molten_imperium_flowing"),
-                    new BaseFlowingFluid.Flowing(MOLTEN_IMPERIUM_PROPERTIES)
+                    createMoltenFlowingFluid(MOLTEN_IMPERIUM_PROPERTIES)
             );
             registry.register(
                     MysticalAgradditions.resource("molten_supremium"),
-                    new BaseFlowingFluid.Source(MOLTEN_SUPREMIUM_PROPERTIES
+                    createMoltenSourceFluid(MOLTEN_SUPREMIUM_PROPERTIES
                             .block(() -> (LiquidBlock) ModBlocks.MOLTEN_SUPREMIUM.get())
                             .bucket(ModItems.MOLTEN_SUPREMIUM_BUCKET)
                     )
             );
             registry.register(
                     MysticalAgradditions.resource("molten_supremium_flowing"),
-                    new BaseFlowingFluid.Flowing(MOLTEN_SUPREMIUM_PROPERTIES)
+                    createMoltenFlowingFluid(MOLTEN_SUPREMIUM_PROPERTIES)
             );
             registry.register(
                     MysticalAgradditions.resource("molten_awakened_supremium"),
-                    new BaseFlowingFluid.Source(MOLTEN_AWAKENED_SUPREMIUM_PROPERTIES
+                    createMoltenSourceFluid(MOLTEN_AWAKENED_SUPREMIUM_PROPERTIES
                             .block(() -> (LiquidBlock) ModBlocks.MOLTEN_AWAKENED_SUPREMIUM.get())
                             .bucket(ModItems.MOLTEN_AWAKENED_SUPREMIUM_BUCKET)
                     )
             );
             registry.register(
                     MysticalAgradditions.resource("molten_awakened_supremium_flowing"),
-                    new BaseFlowingFluid.Flowing(MOLTEN_AWAKENED_SUPREMIUM_PROPERTIES)
+                    createMoltenFlowingFluid(MOLTEN_AWAKENED_SUPREMIUM_PROPERTIES)
             );
             registry.register(
                     MysticalAgradditions.resource("molten_insanium"),
-                    new BaseFlowingFluid.Source(MOLTEN_INSANIUM_PROPERTIES
+                    createMoltenSourceFluid(MOLTEN_INSANIUM_PROPERTIES
                             .block(() -> (LiquidBlock) ModBlocks.MOLTEN_INSANIUM.get())
                             .bucket(ModItems.MOLTEN_INSANIUM_BUCKET)
                     )
             );
             registry.register(
                     MysticalAgradditions.resource("molten_insanium_flowing"),
-                    new BaseFlowingFluid.Flowing(MOLTEN_INSANIUM_PROPERTIES)
+                    createMoltenFlowingFluid(MOLTEN_INSANIUM_PROPERTIES)
             );
             registry.register(
                     MysticalAgradditions.resource("molten_soulium"),
-                    new BaseFlowingFluid.Source(MOLTEN_SOULIUM_PROPERTIES
+                    createMoltenSourceFluid(MOLTEN_SOULIUM_PROPERTIES
                             .block(() -> (LiquidBlock) ModBlocks.MOLTEN_SOULIUM.get())
                             .bucket(ModItems.MOLTEN_SOULIUM_BUCKET)
                     )
             );
             registry.register(
                     MysticalAgradditions.resource("molten_soulium_flowing"),
-                    new BaseFlowingFluid.Flowing(MOLTEN_SOULIUM_PROPERTIES)
+                    createMoltenFlowingFluid(MOLTEN_SOULIUM_PROPERTIES)
             );
         });
+    }
+
+    private static BaseFlowingFluid.Source createMoltenSourceFluid(BaseFlowingFluid.Properties properties) {
+        return new BaseFlowingFluid.Source(properties) {
+            @Override
+            protected void entityInside(Level level, BlockPos pos, Entity entity, InsideBlockEffectApplier effectApplier) {
+                effectApplier.apply(InsideBlockEffectType.CLEAR_FREEZE);
+                effectApplier.apply(InsideBlockEffectType.LAVA_IGNITE);
+                effectApplier.runAfter(InsideBlockEffectType.LAVA_IGNITE, Entity::lavaHurt);
+            }
+        };
+    }
+
+    private static BaseFlowingFluid.Flowing createMoltenFlowingFluid(BaseFlowingFluid.Properties properties) {
+        return new BaseFlowingFluid.Flowing(properties) {
+            @Override
+            protected void entityInside(Level level, BlockPos pos, Entity entity, InsideBlockEffectApplier effectApplier) {
+                effectApplier.apply(InsideBlockEffectType.CLEAR_FREEZE);
+                effectApplier.apply(InsideBlockEffectType.LAVA_IGNITE);
+                effectApplier.runAfter(InsideBlockEffectType.LAVA_IGNITE, Entity::lavaHurt);
+            }
+        };
     }
 }
