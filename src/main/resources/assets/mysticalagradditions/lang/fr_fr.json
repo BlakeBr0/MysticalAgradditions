@@ -22,6 +22,13 @@
   "block.mysticalagradditions.neutronium_crux": "Crux de Neutronium",
   "block.mysticalagradditions.nitro_crystal_crux": "Crux de cristal nitro",
 
+  "block.mysticalagradditions.molten_inferium": "Inferium en fusion",
+  "block.mysticalagradditions.molten_prudentium": "Prudentium en fusion",
+  "block.mysticalagradditions.molten_tertium": "Tertium en fusion",
+  "block.mysticalagradditions.molten_imperium": "Imperium en fusion",
+  "block.mysticalagradditions.molten_supremium": "Supremium en fusion",
+  "block.mysticalagradditions.molten_soulium": "Soulium en fusion",
+
   "item.mysticalagradditions.insanium_essence": "Essence d'Insanium",
   "item.mysticalagradditions.insanium_ingot": "Lingot d'Insanium",
   "item.mysticalagradditions.insanium_nugget": "Pépite d'Insanium",
