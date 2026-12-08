@@ -22,6 +22,13 @@
   "block.mysticalagradditions.neutronium_crux": "ニュートロニウムの核",
   "block.mysticalagradditions.nitro_crystal_crux": "ニトロクリスタルの核",
 
+  "block.mysticalagradditions.molten_inferium": "溶融したインフェリウム",
+  "block.mysticalagradditions.molten_prudentium": "溶融したプルデンティウム",
+  "block.mysticalagradditions.molten_tertium": "溶融したテルティウム",
+  "block.mysticalagradditions.molten_imperium": "溶融したインペリウム",
+  "block.mysticalagradditions.molten_supremium": "溶融したスプレミウム",
+  "block.mysticalagradditions.molten_soulium": "溶融したソウリウム",
+
   "item.mysticalagradditions.insanium_essence": "インサニウムのエッセンス",
   "item.mysticalagradditions.insanium_ingot": "インサニウムインゴット",
   "item.mysticalagradditions.insanium_nugget": "インサニウム塊",

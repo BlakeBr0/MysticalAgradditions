@@ -25,6 +25,13 @@
   "block.mysticalagradditions.neutronium_crux": "中子素核心",
   "block.mysticalagradditions.nitro_crystal_crux": "下界水晶核心",
 
+  "block.mysticalagradditions.molten_inferium": "熔融下级精华",
+  "block.mysticalagradditions.molten_prudentium": "熔融初级精华",
+  "block.mysticalagradditions.molten_tertium": "熔融中级精华",
+  "block.mysticalagradditions.molten_imperium": "熔融高级精华",
+  "block.mysticalagradditions.molten_supremium": "熔融终极精华",
+  "block.mysticalagradditions.molten_soulium": "熔融离魂精华",
+
   "item.mysticalagradditions.insanium_essence": "究极精华",
   "item.mysticalagradditions.insanium_ingot": "究极精华锭",
   "item.mysticalagradditions.insanium_nugget": "究极精华粒",

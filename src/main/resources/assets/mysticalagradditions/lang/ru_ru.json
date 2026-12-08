@@ -22,6 +22,13 @@
   "block.mysticalagradditions.neutronium_crux": "Основание из нейтрония",
   "block.mysticalagradditions.nitro_crystal_crux": "Основание из Нитро-кристалла",
 
+  "block.mysticalagradditions.molten_inferium": "Расплавленный инферий",
+  "block.mysticalagradditions.molten_prudentium": "Расплавленный прудентий",
+  "block.mysticalagradditions.molten_tertium": "Расплавленный тертий",
+  "block.mysticalagradditions.molten_imperium": "Расплавленный империй",
+  "block.mysticalagradditions.molten_supremium": "Расплавленный супремий",
+  "block.mysticalagradditions.molten_soulium": "Расплавленный соулий",
+
   "item.mysticalagradditions.insanium_essence": "Инсаниевая эссенция",
   "item.mysticalagradditions.insanium_ingot": "Инсаниевый слиток",
   "item.mysticalagradditions.insanium_nugget": "Кусочек инсания",
